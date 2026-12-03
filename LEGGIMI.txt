@@ -1,2 +1,6 @@
-ANGIOLÈ MANAGER 3.0
-Pubblicare tutti i file su hosting statico HTTPS, aprire in Safari e aggiungere alla schermata Home. Non aprire dall'anteprima File. Al primo avvio scegliere username e PIN. Conservare le credenziali: non esiste recupero remoto. Archivio AES-GCM con chiave PBKDF2. I backup JSON esportati sono in chiaro. Il blocco tentativi è locale, non impedisce attacchi offline a un PIN debole. Migrazione dei dati precedenti solo sullo stesso archivio browser/origine. Fare backup prima dell'aggiornamento. Etichette PNG 50x30 mm da importare in Print Master. Nessuna stampa Bluetooth diretta.
+ANGIOLÈ MANAGER
+Pubblica tutti i file dell’app su hosting statico HTTPS, apri in Safari e aggiungi alla schermata Home.
+Usa lo stesso account Supabase su iPhone e iPad. Per conservare i dati precedenti, apri Backup → Importa archivio locale sul dispositivo originale.
+L’accesso locale con username e PIN resta disponibile. Conserva le credenziali e la password dei backup cifrati.
+Per le etichette salva il PNG, importalo in Print Master e imposta 50 × 30 mm.
+Le istruzioni per attivare Supabase e verificare la sincronizzazione sono nel README.
